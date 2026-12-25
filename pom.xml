@@ -1273,16 +1273,6 @@ along with aorepo-parent.  If not, see <https://www.gnu.org/licenses/>.
       </snapshots>
     </pluginRepository>
     <pluginRepository>
-      <id>aorepo-repository-snapshots</id>
-      <url>https://aorepo.org/maven2/</url>
-      <releases>
-        <enabled>false</enabled>
-      </releases>
-      <snapshots>
-        <checksumPolicy>fail</checksumPolicy>
-      </snapshots>
-    </pluginRepository>
-    <pluginRepository>
       <id>aoapps-snapshots</id>
       <name>AOApps Snapshot Repository</name>
       <url>https://snapshots.maven.aoapps.com/</url>
@@ -1308,16 +1298,6 @@ along with aorepo-parent.  If not, see <https://www.gnu.org/licenses/>.
       </snapshots>
     </repository>
     <repository>
-      <id>aorepo-repository-snapshots</id>
-      <url>https://aorepo.org/maven2/</url>
-      <releases>
-        <enabled>false</enabled>
-      </releases>
-      <snapshots>
-        <checksumPolicy>fail</checksumPolicy>
-      </snapshots>
-    </repository>
-    <repository>
       <id>aoapps-snapshots</id>
       <name>AOApps Snapshot Repository</name>
       <url>https://snapshots.maven.aoapps.com/</url>
@@ -1331,6 +1311,11 @@ along with aorepo-parent.  If not, see <https://www.gnu.org/licenses/>.
   </repositories>
 
   <distributionManagement>
+    <snapshotRepository>
+      <id>aoapps-distribution</id>
+      <name>AOApps Snapshot Repository</name>
+      <url>scpexe://snapshots.maven.aoapps.com/var/www/snapshots.maven.aoapps.com/htdocs</url>
+    </snapshotRepository>
     <repository>
       <id>aorepo-distribution</id>
       <url>scpexe://aorepo.org/var/www/aorepo.org/webapps/maven2</url>
