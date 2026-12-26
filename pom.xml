@@ -1288,6 +1288,7 @@ along with aorepo-parent.  If not, see <https://www.gnu.org/licenses/>.
   <repositories>
     <repository>
       <id>aorepo-repository</id>
+      <name>AORepo Repository</name>
       <url>https://aorepo.org/maven2/</url>
       <releases>
         <updatePolicy>never</updatePolicy>
